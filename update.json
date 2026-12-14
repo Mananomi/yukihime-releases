@@ -1,7 +1,7 @@
 {
-  "version": "1.5.68",
-  "url": "https://github.com/Mananomi/yukihime-releases/releases/download/v1.5.68/CompanionAssistant.exe",
-  "size": 112575718,
-  "sha256": "25970a3f272d3f3f0f56e0da420da7239a4e2c6f1206d1487ad6f39842465db9",
-  "notes": "Her voice now gets itself in one press, and the update shows a real progress window. The program is Companion Assistant now."
+  "version": "1.5.77",
+  "url": "https://github.com/Mananomi/yukihime-releases/releases/download/v1.5.77/CompanionAssistant.exe",
+  "size": 112728450,
+  "sha256": "b8810016d31ac54f7b6624b0729937203ed6b9a49af1319d59c70454523d6068",
+  "notes": "Big Quiet button, companion hotkey, viewer notes, recap, bot-drop reconnect, companion effects, and a Windows installer."
 }
