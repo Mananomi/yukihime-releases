@@ -1,7 +1,7 @@
 {
-  "version": "1.5.57",
-  "url": "https://github.com/Mananomi/yukihime-releases/releases/download/v1.5.57/YukiHime.exe",
-  "size": 112380176,
-  "sha256": "066a75c39b03cbc351a52ca4f1945b2432d78c04012e51b336de037dc8d2db73",
-  "notes": "Updates are built in now: the app tells you when a new version is ready."
+  "version": "1.5.68",
+  "url": "https://github.com/Mananomi/yukihime-releases/releases/download/v1.5.68/CompanionAssistant.exe",
+  "size": 112575718,
+  "sha256": "25970a3f272d3f3f0f56e0da420da7239a4e2c6f1206d1487ad6f39842465db9",
+  "notes": "Her voice now gets itself in one press, and the update shows a real progress window. The program is Companion Assistant now."
 }
