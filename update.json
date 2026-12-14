@@ -1,7 +1,7 @@
 {
-  "version": "1.5.77",
-  "url": "https://github.com/Mananomi/yukihime-releases/releases/download/v1.5.77/CompanionAssistant.exe",
-  "size": 112728450,
-  "sha256": "b8810016d31ac54f7b6624b0729937203ed6b9a49af1319d59c70454523d6068",
-  "notes": "Big Quiet button, companion hotkey, viewer notes, recap, bot-drop reconnect, companion effects, and a Windows installer."
+  "version": "1.5.86",
+  "url": "https://github.com/Mananomi/yukihime-releases/releases/download/v1.5.86/CompanionAssistant.exe",
+  "size": 112739507,
+  "sha256": "64954734ca600c609ad67bc1dcd6610f7abb1016d4bbc2ee06b517345c978e6a",
+  "notes": "Clearer voice and one voice per companion for each language, a softer Yuki voice with a Tone choice, a time zone card, an ad-break warning with voice, banner and Windows notification, time-by-voice commands, and emotes that are never read aloud."
 }
