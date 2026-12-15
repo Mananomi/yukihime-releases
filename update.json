@@ -1,7 +1,7 @@
 {
-  "version": "1.5.87",
-  "url": "https://github.com/Mananomi/yukihime-releases/releases/download/v1.5.87/CompanionAssistant.exe",
-  "size": 112743973,
-  "sha256": "09b460596ace783973f0a51212af0043514e4145f4429245ff2a6e7134a44639",
-  "notes": "The Listen button now turns her voice commands on and off. The mic is fully closed while it is off, Ctrl+Alt+C turns Listen on and off, and Listen stays as you left it after a restart."
+  "version": "1.5.95",
+  "url": "https://github.com/Mananomi/yukihime-releases/releases/download/v1.5.95/CompanionAssistant.exe",
+  "size": 112747256,
+  "sha256": "782f3fea13a418a7c7bc5a0eafc23977c5c62ed3e9f73a496e7f7ade3157adb6",
+  "notes": "Her new Frostlight ElevenLabs voice with steady volume, a voice sheet on the Voice tab, a new blue-purple program icon kept separate from companion pictures, and Listen now answers only to her name or a voice command."
 }
