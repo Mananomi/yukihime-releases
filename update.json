@@ -1,7 +1,7 @@
 {
-  "version": "1.6.2",
-  "url": "https://github.com/Mananomi/yukihime-releases/releases/download/v1.6.2/CompanionAssistant.exe",
-  "size": 112745942,
-  "sha256": "bef5e9adb25d8e7aed8690e80517c0aa685388360d4935c0c38cd73b047aaaa7",
-  "notes": "A big update about her ears, the Live tab and the menu: a microphone picker in Setup, Away mode by voice, a new Attention tab with a count badge, real Twitch clips in chat, a cleaner Live tab, and Setup in the menu. The Stream quick-answers dropdown, hold-to-talk bar, F8 shortcut, Stop mic, Only after Yuki checkbox and big Away button are gone."
+  "version": "1.6.5",
+  "url": "https://github.com/Mananomi/yukihime-releases/releases/download/v1.6.5/CompanionAssistant.exe",
+  "size": 112751093,
+  "sha256": "b30b8d2c0325af5fbc63a6d2bd4c55318325c5a80bd47c9df2747880ff24042f",
+  "notes": "A Delete button under each recap on the Recap tab, Away mode and Quiet mode now voice only with a small line in the header, and every voice and chat command now follows the companion you picked."
 }
