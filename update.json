@@ -1,7 +1,7 @@
 {
-  "version": "1.6.5",
-  "url": "https://github.com/Mananomi/yukihime-releases/releases/download/v1.6.5/CompanionAssistant.exe",
-  "size": 112751093,
-  "sha256": "b30b8d2c0325af5fbc63a6d2bd4c55318325c5a80bd47c9df2747880ff24042f",
-  "notes": "A Delete button under each recap on the Recap tab, Away mode and Quiet mode now voice only with a small line in the header, and every voice and chat command now follows the companion you picked."
+  "version": "1.7.2",
+  "url": "https://github.com/Mananomi/yukihime-releases/releases/download/v1.7.2/CompanionAssistant.exe",
+  "size": 112758664,
+  "sha256": "ca9e8dd3393ec1c58746c1cf491cd7f1b8ae219f2e9eaf69ed814b29ef186909",
+  "notes": "A big update with everything since 1.6.5: no cut-off while she speaks, real Twitch ad breaks with a Connect Twitch account button, emote and GIF filtering, tighter voice commands only, a voice meter bar on the Live tab, and a repeat voice command."
 }
