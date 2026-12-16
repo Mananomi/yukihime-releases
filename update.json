@@ -1,7 +1,7 @@
 {
-  "version": "1.7.2",
-  "url": "https://github.com/Mananomi/yukihime-releases/releases/download/v1.7.2/CompanionAssistant.exe",
-  "size": 112758664,
-  "sha256": "ca9e8dd3393ec1c58746c1cf491cd7f1b8ae219f2e9eaf69ed814b29ef186909",
-  "notes": "A big update with everything since 1.6.5: no cut-off while she speaks, real Twitch ad breaks with a Connect Twitch account button, emote and GIF filtering, tighter voice commands only, a voice meter bar on the Live tab, and a repeat voice command."
+  "version": "1.7.6",
+  "url": "https://github.com/Mananomi/yukihime-releases/releases/download/v1.7.6/CompanionAssistant.exe",
+  "size": 112765016,
+  "sha256": "96de92d7e878d4d0bf43d97f07e435b466b7ed66529ed109dbe206fa852faf1d",
+  "notes": "Everything since 1.7.2: the guide voice command for guide me and boss help with no spoilers, Listen on and off sounds, the Ads On/Off switch, the Live and Offline header indicator, the Listen talk box and the While you were away recap starting empty on every launch, and no dropdowns on the Ads card."
 }
