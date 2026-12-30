@@ -1,7 +1,7 @@
 {
-  "version": "1.8.21",
-  "url": "https://github.com/Mananomi/yukihime-releases/releases/download/v1.8.21/CompanionAssistant.exe",
-  "size": 112810540,
-  "sha256": "a5c7c9df18e0638d6718541b67718f9c15d65db69ce944a41aa98d38737bcdca",
-  "notes": "Big update since 1.7.6: stability and a lighter program, auto-retry picture with Low/Medium/High/Max quality, clearer audio and mic, one OBS-style voice meter bar, checked voice commands, picture source picker and held source, draggable and resizable Live panels with Edit layout, saved layout and Reset layout, Extras tab, stream notifications, automatic recap, Disconnect beside chat, Listen controls with Noise suppression, and the End session button and big Live bar removed."
+  "version": "1.8.22",
+  "url": "https://github.com/Mananomi/yukihime-releases/releases/download/v1.8.22/CompanionAssistant.exe",
+  "size": 112812442,
+  "sha256": "4ebc430c364348829e185df31dec98981942918d108ad3abd15856d89835fdca",
+  "notes": "New in 1.8.22: chat lines that are ads or promos are skipped instead of read aloud, Settings is rebuilt as a Discord-style popout with categories, a \"how long have I been streaming\" voice command, and greeting voice commands for morning, afternoon, evening, night, chat, viewers by name and goodbye. Ad break alerts and the Ads card are removed."
 }
